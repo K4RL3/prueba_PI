@@ -1,0 +1,323 @@
+[
+  {
+    "id": 1,
+    "nombre": "Leanne Graham",
+    "usuario": "Bret",
+    "correo_electronico": "Sincere@april.biz",
+    "direccion": {
+      "calle": "Kulas Light",
+      "apartamento": "Apt. 556",
+      "ciudad": "Gwenborough",
+      "codigo_postal": "92998-3874"
+    },
+    "geo": {
+      "latitud": "-37.3159",
+      "longitud": "81.1496"
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "Ervin Howell",
+    "usuario": "Antonette",
+    "correo_electronico": "Shanna@melissa.tv",
+    "direccion": {
+      "calle": "Victor Plains",
+      "apartamento": "Suite 879",
+      "ciudad": "Wisokyburgh",
+      "codigo_postal": "90566-7771"
+    },
+    "geo": {
+      "latitud": "-43.9509",
+      "longitud": "-34.4618"
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "Carmen Torres",
+    "usuario": "MariaC",
+    "correo_electronico": "carmen.torres@ejemplo.com",
+    "direccion": {
+      "calle": "Avenida Libertad",
+      "apartamento": "Piso 12B",
+      "ciudad": "Barcelona",
+      "codigo_postal": "08001"
+    },
+    "geo": {
+      "latitud": "41.3851",
+      "longitud": "2.1734"
+    }
+  },
+  {
+    "id": 4,
+    "nombre": "Juan Pérez",
+    "usuario": "Juanito123",
+    "correo_electronico": "juan.perez@correo.com",
+    "direccion": {
+      "calle": "Calle Mayor",
+      "apartamento": "Apt. 202",
+      "ciudad": "Madrid",
+      "codigo_postal": "28013"
+    },
+    "geo": {
+      "latitud": "40.4168",
+      "longitud": "-3.7038"
+    }
+  },
+  {
+    "id": 5,
+    "nombre": "Ana García",
+    "usuario": "Ana_G",
+    "correo_electronico": "ana.garcia@correo.com",
+    "direccion": {
+      "calle": "Calle Falsa",
+      "apartamento": "Piso 5",
+      "ciudad": "Valencia",
+      "codigo_postal": "46001"
+    },
+    "geo": {
+      "latitud": "39.4699",
+      "longitud": "-0.3763"
+    }
+  },
+  {
+    "id": 6,
+    "nombre": "Carlos Sánchez",
+    "usuario": "Carlos_S",
+    "correo_electronico": "carlos.sanchez@ejemplo.com",
+    "direccion": {
+      "calle": "Avenida de la Paz",
+      "apartamento": "Apt. 300",
+      "ciudad": "Sevilla",
+      "codigo_postal": "41010"
+    },
+    "geo": {
+      "latitud": "37.3886",
+      "longitud": "-5.9823"
+    }
+  },
+  {
+    "id": 7,
+    "nombre": "Lucía Fernández",
+    "usuario": "Luchi",
+    "correo_electronico": "lucia.fernandez@correo.com",
+    "direccion": {
+      "calle": "Calle del Sol",
+      "apartamento": "Piso 3",
+      "ciudad": "Granada",
+      "codigo_postal": "18001"
+    },
+    "geo": {
+      "latitud": "37.1761",
+      "longitud": "-3.5986"
+    }
+  },
+  {
+    "id": 8,
+    "nombre": "Pedro Martínez",
+    "usuario": "pedritoM",
+    "correo_electronico": "pedro.martinez@correo.com",
+    "direccion": {
+      "calle": "Calle de la Luna",
+      "apartamento": "Apt. 444",
+      "ciudad": "Bilbao",
+      "codigo_postal": "48001"
+    },
+    "geo": {
+      "latitud": "43.2630",
+      "longitud": "-2.9350"
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "Marta López",
+    "usuario": "marta.l",
+    "correo_electronico": "marta.lopez@ejemplo.com",
+    "direccion": {
+      "calle": "Calle de la Estrella",
+      "apartamento": "Piso 2",
+      "ciudad": "Murcia",
+      "codigo_postal": "30001"
+    },
+    "geo": {
+      "latitud": "37.9835",
+      "longitud": "-1.1296"
+    }
+  },
+  {
+    "id": 10,
+    "nombre": "Javier Díaz",
+    "usuario": "JaviD",
+    "correo_electronico": "javier.diaz@correo.com",
+    "direccion": {
+      "calle": "Calle del Río",
+      "apartamento": "Apt. 7",
+      "ciudad": "Zaragoza",
+      "codigo_postal": "50001"
+    },
+    "geo": {
+      "latitud": "41.6488",
+      "longitud": "-0.8891"
+    }
+  },
+  {
+    "id": 11,
+    "nombre": "Laura González",
+    "usuario": "Laurita",
+    "correo_electronico": "laura.gonzalez@correo.com",
+    "direccion": {
+      "calle": "Calle de la Paz",
+      "apartamento": "Piso 11",
+      "ciudad": "Oviedo",
+      "codigo_postal": "33001"
+    },
+    "geo": {
+      "latitud": "43.3600",
+      "longitud": "-5.8494"
+    }
+  },
+  {
+    "id": 12,
+    "nombre": "José Ramírez",
+    "usuario": "JoseR",
+    "correo_electronico": "jose.ramirez@correo.com",
+    "direccion": {
+      "calle": "Avenida de los Reyes",
+      "apartamento": "Apt. 105",
+      "ciudad": "Alicante",
+      "codigo_postal": "03001"
+    },
+    "geo": {
+      "latitud": "38.3452",
+      "longitud": "-0.4810"
+    }
+  },
+  {
+    "id": 13,
+    "nombre": "Sofía Jiménez",
+    "usuario": "SofiJ",
+    "correo_electronico": "sofia.jimenez@ejemplo.com",
+    "direccion": {
+      "calle": "Calle 4 de Julio",
+      "apartamento": "Piso 1",
+      "ciudad": "Córdoba",
+      "codigo_postal": "14001"
+    },
+    "geo": {
+      "latitud": "37.8833",
+      "longitud": "-4.7794"
+    }
+  },
+  {
+    "id": 14,
+    "nombre": "Víctor Sánchez",
+    "usuario": "VictorS",
+    "correo_electronico": "victor.sanchez@correo.com",
+    "direccion": {
+      "calle": "Calle del Norte",
+      "apartamento": "Apt. 6",
+      "ciudad": "Toledo",
+      "codigo_postal": "45001"
+    },
+    "geo": {
+      "latitud": "39.8628",
+      "longitud": "-4.0273"
+    }
+  },
+  {
+    "id": 15,
+    "nombre": "Elena Castro",
+    "usuario": "ElenaC",
+    "correo_electronico": "elena.castro@ejemplo.com",
+    "direccion": {
+      "calle": "Calle de las Flores",
+      "apartamento": "Piso 7",
+      "ciudad": "Palma",
+      "codigo_postal": "07001"
+    },
+    "geo": {
+      "latitud": "39.5696",
+      "longitud": "2.6502"
+    }
+  },
+  {
+    "id": 16,
+    "nombre": "Andrés Rodríguez",
+    "usuario": "AndresR",
+    "correo_electronico": "andres.rodriguez@correo.com",
+    "direccion": {
+      "calle": "Calle Nueva",
+      "apartamento": "Apt. 8",
+      "ciudad": "Las Palmas",
+      "codigo_postal": "35001"
+    },
+    "geo": {
+      "latitud": "28.1235",
+      "longitud": "-15.4367"
+    }
+  },
+  {
+    "id": 17,
+    "nombre": "Raquel Morales",
+    "usuario": "RaquelM",
+    "correo_electronico": "raquel.morales@ejemplo.com",
+    "direccion": {
+      "calle": "Avenida Constitución",
+      "apartamento": "Piso 2",
+      "ciudad": "San Sebastián",
+      "codigo_postal": "20001"
+    },
+    "geo": {
+      "latitud": "43.3195",
+      "longitud": "-1.9812"
+    }
+  },
+  {
+    "id": 18,
+    "nombre": "Felipe Martín",
+    "usuario": "FelipeM",
+    "correo_electronico": "felipe.martin@correo.com",
+    "direccion": {
+      "calle": "Calle San Juan",
+      "apartamento": "Apt. 10",
+      "ciudad": "Vigo",
+      "codigo_postal": "36201"
+    },
+    "geo": {
+      "latitud": "42.2403",
+      "longitud": "-8.7207"
+    }
+  },
+  {
+    "id": 19,
+    "nombre": "Isabel Ruiz",
+    "usuario": "IsabelR",
+    "correo_electronico": "isabel.ruiz@ejemplo.com",
+    "direccion": {
+      "calle": "Calle del Mar",
+      "apartamento": "Piso 4",
+      "ciudad": "Gijón",
+      "codigo_postal": "33201"
+    },
+    "geo": {
+      "latitud": "43.5450",
+      "longitud": "-5.6757"
+    }
+  },
+  {
+    "id": 20,
+    "nombre": "Joaquín López",
+    "usuario": "JoaquinL",
+    "correo_electronico": "joaquin.lopez@correo.com",
+    "direccion": {
+      "calle": "Calle de la Palma",
+      "apartamento": "Apt. 3",
+      "ciudad": "Burgos",
+      "codigo_postal": "09001"
+    },
+    "geo": {
+      "latitud": "42.3417",
+      "longitud": "-3.7016"
+    }
+  }
+
+]
